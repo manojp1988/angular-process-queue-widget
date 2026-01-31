@@ -1,0 +1,26 @@
+<div class="history-container">
+  <nz-card [nzTitle]="headerTemplate" [nzExtra]="backTemplate">
+    <ng-template #headerTemplate>
+      <div class="header-title">
+        <span nz-icon nzType="history"></span>
+        Task History
+      </div>
+    </ng-template>
+    <ng-template #backTemplate>
+      <a nz-button nzType="link" routerLink="/">
+        <span nz-icon nzType="arrow-left"></span>
+        Back to Dashboard
+      </a>
+    </ng-template>
+
+    <div class="grid-wrapper">
+      <ag-grid-angular
+        style="width: 100%; height: 600px"
+        [rowData]="rowData()"
+        [columnDefs]="columnDefs"
+        class="ag-theme-alpine"
+      >
+      </ag-grid-angular>
+    </div>
+  </nz-card>
+</div>

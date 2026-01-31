@@ -17,6 +17,9 @@ import {
   DownOutline,
   CheckCircleOutline,
   CloseCircleOutline,
+  ExpandOutline,
+  HistoryOutline,
+  ArrowLeftOutline,
 } from '@ant-design/icons-angular/icons';
 
 registerLocaleData(en);
@@ -32,6 +35,9 @@ const icons = [
   DownOutline,
   CheckCircleOutline,
   CloseCircleOutline,
+  ExpandOutline,
+  HistoryOutline,
+  ArrowLeftOutline,
 ];
 
 export const appConfig: ApplicationConfig = {
